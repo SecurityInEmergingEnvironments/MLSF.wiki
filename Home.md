@@ -1,5 +1,3 @@
-[TOC]
-
 # Machine Learning Security Framework( MLSF )
 
 In an application that employs machine learning to make decisions about the data in it's environment, there is a common problem that occurs when the environment begins to change. The data that was intially used to train the model may no longer be a good representation of the current state of an environment, so new data must be collected from the new environment to re-train the model so that it once again performs well. This is called *concept drift*.
